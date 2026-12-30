@@ -5980,7 +5980,7 @@ dependencies = [
     { name = "click", version = "8.4.1", source = { registry = "https://pypi.org/simple" } },
     { name = "filelock" },
     { name = "fsspec" },
-    { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'x86_64' or (platform_machine == 'arm64' and sys_platform != 'darwin')" },
+    { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'amd64' or platform_machine == 'x86_64' or (platform_machine == 'aarch64' or platform_machine == 'arm64') and sys_platform != 'darwin'" },
     { name = "httpx" },
     { name = "packaging" },
     { name = "pyyaml" },
@@ -8272,7 +8272,7 @@ kerberos = [
 
 [[package]]
 name = "python-arango"
-version = "8.3.2"
+version = "8.3.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
@@ -8281,9 +8281,9 @@ dependencies = [
     { name = "requests-toolbelt" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/35/1c/d579992e3a8189d004fbd7516bdaa9e879fba8152365cc184c6d1c3774ec/python_arango-8.3.2.tar.gz", hash = "sha256:312ca279b5cf2e291f1928a6a6c9bc7e36ff55e732c1912461079526162d3290", size = 154847, upload-time = "2026-04-13T10:28:14.178Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b8/a7/c56317c75cda9882c0618770e0b0e28b4dc063c6937f709b311a613440a0/python_arango-8.3.4.tar.gz", hash = "sha256:fc6355d7cbe7997ee035a6742cc1116bffac8dea9f47fbbaac994a715ce024f6", size = 156916, upload-time = "2026-08-25T06:32:48.943Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cc/95/ddc25f7f3d8b6c9bfa615807e9cd2241148bcd18b53c6de465ed0e29426e/python_arango-8.3.2-py3-none-any.whl", hash = "sha256:0c42913b79928cf9a1941815c8c9169c74959cd1dac60395dde589b21e38cddf", size = 116291, upload-time = "2026-04-13T10:28:12.874Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/89/c6a27c8b79326610ecdce73f9bd6eabed7cec6da6adbc6807c8673403666/python_arango-8.3.4-py3-none-any.whl", hash = "sha256:ab1666e0cbb02a1738f3bf1050a56463f34e0ffe8b438a34a2824d427e9d621b", size = 116684, upload-time = "2026-08-25T06:32:47.878Z" },
 ]
 
 [[package]]
